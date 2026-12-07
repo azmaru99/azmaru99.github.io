@@ -70,7 +70,7 @@ const PROJECTS = [
   },
   {
     title: "メジャー大会戦績",
-    description: "名人戦・全日本選手権・王座戦（2004年〜）161大会の順位と全対局をまとめたサイト。選手名で検索すると、その人の出場大会と成績が一覧で見られる。",
+    description: "名人戦・全日本選手権・王座戦をはじめ、連盟レーティングに載っている全5,013大会（2003年〜）の順位と全対局をまとめたサイト。選手ごとに各大会の順位と優勝・準優勝・3位の回数が見られ、優勝回数ランキングもある。",
     url: "https://azmaru99.github.io/othello-results/",
     category: "サイト",
     tags: ["JavaScript", "Python", "GitHub Pages"],
