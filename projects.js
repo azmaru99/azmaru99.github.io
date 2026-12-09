@@ -78,4 +78,13 @@ const PROJECTS = [
     repo: "https://github.com/azmaru99/othello-results",
     image: "othello-results.png",
   },
+  {
+    title: "オンライン対局オセロ",
+    description: "カメラ通話をしながら離れた相手と対局できるオセロ。本物の盤のような見た目、対局時計（持ち時間）、石を自分で返すモード、観戦とコメント、終わった対局を持ち時間どおりに再生する機能つき。",
+    url: "https://realothello.web.app/",
+    category: "ゲーム",
+    tags: ["JavaScript", "Firebase", "WebRTC"],
+    date: "2026-12",
+    image: "realothello.png",
+  },
 ];
